@@ -7,6 +7,8 @@ Project ini sekarang memakai workflow dua tahap:
 3. Gambar sintetis digabung ke train set untuk melatih classifier CNN custom atau pretrained.
 4. Evaluasi akhir menampilkan confusion matrix, kurva loss/accuracy classifier, distribusi latent space, dan error fitur real-vs-sintetis.
 
+![banana ripeness unet](banana ripeness unet.png)
+
 ## Struktur dataset
 
 ```text
@@ -87,3 +89,4 @@ outputs/
 - Grafik error fitur membandingkan:
   - gambar asli vs rekonstruksinya sendiri
   - gambar sintetis vs gambar real terdekat pada kelas yang sama di latent space
+
