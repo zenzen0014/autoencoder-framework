@@ -1,6 +1,4 @@
 .env
-./__pycache__
-./dataset
-./outputs
-./src/__init__.py
-./src/__pycache__
+__pycache__/
+outputs/
+dataset/
