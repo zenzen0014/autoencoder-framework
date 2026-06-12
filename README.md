@@ -8,7 +8,7 @@ Project ini sekarang memakai workflow dua tahap:
 4. Evaluasi akhir menampilkan confusion matrix, kurva loss/accuracy classifier, distribusi latent space, dan error fitur real-vs-sintetis.
 
 
-![banana ripeness unet](./banana%20ripeness%20unet.png)
+![banana ripeness Autoencoder](./banana%20ripeness%20autoencoder.png)
 
 
 ## Struktur dataset
